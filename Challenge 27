@@ -1,0 +1,35 @@
+Simple Tag/Pill Component UI Design
+Step 1: Design Tag Shape
+- Create a small rectangular or rounded-edge shape to contain the tag label.
+- Use a consistent color scheme and typography for the tag.
+
+Step 2: Add Text Label
+- Add a short text label to the tag, such as "Category", "New", or "Important".
+- Use a clear and readable font for the label.
+
+Step 3: Add Dismissible Icon (Optional)
+- If the tag is dismissible, add a small "x" icon to the right side of the label.
+- Make sure the icon is easily clickable and has sufficient spacing.
+
+Step 4: Style Tag Component
+- Use different colors or backgrounds to differentiate between tag types (e.g., categories, notifications).
+- Add subtle hover effects or active states to enhance user interaction.
+
+Step 5: Test and Refine
+- Test the tag component on different devices and screen sizes.
+- Iterate on the design based on feedback and testing results.
+
+*Key Elements:*
+
+- *Tag Shape*: Small rectangular or rounded-edge shape
+- *Text Label*: Short and clear label (e.g., "Category", "New", "Important")
+- *Dismissible Icon*: Small "x" icon for dismissible tags
+- *Styling*: Consistent color scheme, typography, and hover effects
+
+*Example:*
+
+- Category
+- New ×
+- Important ×
+
+Use different colors or backgrounds to differentiate between tag types, and add subtle hover effects or active states to enhance user interaction.
